@@ -1,13 +1,16 @@
 <script>
   (function(h,o,u,n,d) {
     h=h[d]=h[d]||{q:[],onReady:function(c){h.q.push(c)}}
-    d=o.createElement(u);d.async=1;d.src=n
+    d=o.createElement(u);d.async=1;d.src=n;d.crossOrigin=''
     n=o.getElementsByTagName(u)[0];n.parentNode.insertBefore(d,n)
-  })(window,document,'script','https://www.datadoghq-browser-agent.com/us1/v5/datadog-rum.js','DD_RUM')
+  })(window,document,'script','https://www.datadoghq-browser-agent.com/us1/v7/datadog-rum.js','DD_RUM')
   window.DD_RUM.onReady(function() {
     window.DD_RUM.init({
-      clientToken: 'pubda189a6f26e3b90f3d3f9939e60b1f65',
-      applicationId: '6ecb9b05-0526-453d-a6eb-11d50bb16907',
+      applicationId: '128b3d97-c1a3-4f53-b082-f4868c418de7',
+      clientToken: 'pubf11fb545563f2a1c16931ea21040d8f6',
+      remoteConfiguration: {
+        id: 'fafdc64e-ef85-403f-b1cc-fbaca3eec9b6',
+      },
       // `site` refers to the Datadog site parameter of your organization
       // see https://docs.datadoghq.com/getting_started/site/
       site: 'datadoghq.com',
