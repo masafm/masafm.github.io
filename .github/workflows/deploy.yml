@@ -34,7 +34,8 @@ jobs:
             - name: Setup Hugo
               uses: peaceiris/actions-hugo@v3.3.0
               with:
-                  hugo-version: "latest"
+                  hugo-version: "0.155.3"
+                  extended: true
                   dart-sass-version: "1.108.2"
 
             - name: Build
